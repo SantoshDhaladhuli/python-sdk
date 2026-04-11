@@ -1,6 +1,13 @@
 from .client.session import ClientSession
 from .client.session_group import ClientSessionGroup
 from .client.stdio import StdioServerParameters, stdio_client
+from .client.transports import (
+    SSETransport,
+    StdioTransport,
+    StreamableHTTPTransport,
+    TransportType,
+    infer_transport,
+)
 from .server.session import ServerSession
 from .server.stdio import stdio_server
 from .shared.exceptions import McpError, UrlElicitationRequiredError
@@ -114,6 +121,7 @@ __all__ = [
     "SamplingMessageContentBlock",
     "SamplingRole",
     "SamplingToolsCapability",
+    "SSETransport",
     "ServerCapabilities",
     "ServerNotification",
     "ServerRequest",
@@ -121,15 +129,19 @@ __all__ = [
     "ServerSession",
     "SetLevelRequest",
     "StdioServerParameters",
+    "StdioTransport",
     "StopReason",
+    "StreamableHTTPTransport",
     "SubscribeRequest",
     "Tool",
     "ToolChoice",
     "ToolResultContent",
     "ToolsCapability",
     "ToolUseContent",
+    "TransportType",
     "UnsubscribeRequest",
     "UrlElicitationRequiredError",
+    "infer_transport",
     "stdio_client",
     "stdio_server",
 ]
